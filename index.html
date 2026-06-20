@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Father's Day — A Tribute</title>
+<meta name="description" content="A cinematic Father's Day tribute with golden sparks and a heartfelt message." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Tinos:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    <div class="loader-ring"></div>
+    <p class="loader-text">Loading...</p>
+  </div>
+
+  <!-- Ambient moving light -->
+  <div class="ambient"></div>
+  <div class="vignette"></div>
+
+  <!-- Particle canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Main -->
+  <main class="hero">
+    <div class="heart-stage">
+      <canvas id="heartCanvas"></canvas>
+      <div class="heart-glow"></div>
+    </div>
+
+    <h1 class="title fade-up">Happy Father's Day</h1>
+    <p class="subtitle fade-up delay-1">— A Tribute to the Greatest Hero —</p>
+
+    <div class="message fade-up delay-2">
+      <p>पापा,</p>
+      <p>आपने अपनी खुशियों से पहले हमेशा मेरी खुशियों को चुना।</p>
+      <p>मेरे हर सपने को पूरा करने के लिए आपने दिन-रात मेहनत की।</p>
+      <p>आज जो भी हूँ, आपकी मेहनत, त्याग और प्यार की वजह से हूँ।</p>
+      <p>आप सिर्फ मेरे पिता नहीं,</p>
+      <p>मेरी ताकत, मेरी प्रेरणा और मेरी सबसे बड़ी पहचान हैं।</p>
+      <p>दिल से धन्यवाद पापा,</p>
+      <p>आप जैसा कोई नहीं। <span class="heart-emoji">❤️</span></p>
+    </div>
+
+    <button id="openLetter" class="cta fade-up delay-3" aria-label="Open my message for Papa">
+      <span>पापा के लिए मेरा संदेश</span>
+    </button>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="letterTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="letter" role="document">
+      <button class="close" data-close aria-label="Close">×</button>
+      <div class="letter-inner">
+        <h2 id="letterTitle" class="letter-title">प्रिय पापा,</h2>
+        <div class="letter-body">
+          <p>शायद मैं कभी शब्दों में नहीं बता पाया कि आप मेरे लिए कितने खास हैं।</p>
+          <p>जब भी मैं गिरा, आपने मुझे संभाला।</p>
+          <p>जब भी मैं डरा, आपने मेरा हौसला बढ़ाया।</p>
+          <p>जब भी मैं हार मानने वाला था, आपने मुझ पर भरोसा किया।</p>
+          <p>आपकी मेहनत, त्याग और प्यार ने मेरी जिंदगी बनाई है।</p>
+          <p>मैं वादा करता हूँ कि एक दिन आपको अपने ऊपर गर्व महसूस करवाऊँगा।</p>
+          <p class="sign">आपका बेटा,<br/><span class="name">Aditya</span> ❤️</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot">Made with ❤️ for Papa</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
